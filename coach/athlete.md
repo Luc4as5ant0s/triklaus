@@ -28,6 +28,7 @@ The coach's current read. Updated after check-ins and tests. Each line says how 
   Give explicit caps and conditions, and check compliance in the next briefing.
 - **Hypothesis:** explicit go/no-go rules work. On 12 Nov he skipped the 800s and ran easy when the warm-up said no.
 - Short sleep: 13 Nov 3h38 → HRV 72 and RHR 45–46 for two days; HRV back to 98 by 15 Nov.
+- **Likely:** sleep drives his recovery markers more than training load does. 16 Nov – 14 Dec: sleep under 6h on ~half the nights, RHR 51–53 and HRV 53–78 (vs 39–45 / ~95 in early Nov), on only ~6–10 h/wk. Heat and work stress are possible co-factors. Read RHR/HRV against sleep before blaming training.
 - **Known:** 30/15 ons at 345 W (107% of the estimated 5′) failed after ~6 reps indoors on 11 Nov 2026, while 30/30 at 345 W was completed on 5 Nov. **Likely** causes: the target was too high for 15″ recoveries, plus accumulated load (5–10 Nov: 30/30, track 200s, 1h54 run, 4h28 ride, 1h13 run; HRV 89 vs 7-d mean 95). Next 30/15s at 310–330 W, starting low.
 - Response to volume jumps: unknown above 18 h/wk. Watch HRV trend, resting HR, sleep and motivation in the durability block (Jan–Feb).
 - Heat: Porto Alegre summer (Dec–Mar) raises HR ~10 bpm at the same effort. Use RPE and power, and don't read heat as lost fitness.

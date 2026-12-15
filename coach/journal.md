@@ -153,3 +153,34 @@ Check-ins, newest at the bottom: what Lucas reported, what the data said, what w
 - Fuelling on the 6h15.
 - Why no swimming (pool access? motivation?).
 - Travel dates.
+
+## 2026-12-15 · Threshold bike tomorrow?
+
+**Lucas:** proposed a threshold bike on Wed 16 Dec: 3 × 12′ at 245–255 W.
+
+**Data (16 Nov – 14 Dec):**
+- **Volume:** ~9.7 / 5.7 / 5.5 / 10.3 h a week (travel weeks were run-only). That's well under the 15.6 h/wk normal and the 15–18 h plan. Four outdoor rides in four weeks. No bike quality since the failed 30/15s on 11 Nov. The 8 Dec sub-threshold 3×15 and the 10 Dec 30/15s were missed. Zwift rides may still not sync, so check.
+- **Sat 12 Dec:** 04:43 group ride, 2h09 at NP 214 W with surges to HR 196, then 45′ at 4:17/km (HR 173, IF 0.90), on **3h28 sleep**. The 26′ "3×8′ sweet spot" file averaged 168 W, so it wasn't done.
+- **Recovery is down on low load:**
+  - RHR 51–53 on 9–14 Dec vs 39–45 in early Nov.
+  - HRV 53 / 59 on 11–12 Dec. 7-d mean 75 vs ~95 in early Nov.
+  - Sleep under 6h on roughly half the nights since 16 Nov.
+  - The only good stretch was 6–7 Dec (HRV 93/100, RHR 43–44).
+- intervals fitness/fatigue are still not trustworthy (the history import is pending).
+
+**Read:**
+- Bike quality is overdue, and a controlled sub-threshold session costs less than the 30/15s, so it's the better fit for this state.
+- LT2 ≈ 250 W is an untested estimate from a November 5′ best. 245–255 W straddles it, and after a bike-light month, indoors and in the heat, the top end may sit over LT2.
+- The depressed markers on ~6–10 h/wk point to sleep, stress or heat (or illness), not training load.
+
+**Did:**
+- Agreed with a bike quality day tomorrow, adjusted to **3 × 12′ @ 235–245 W** (4′ pedalled at ~150 W between reps). The last rep may go to 245–250 W only if RPE ≤ 7 and HR has stayed flat within reps.
+- **Go/no-go on waking:**
+  - Go if RHR ≤ ~48, HRV ≥ ~65 and sleep ≥ 6h.
+  - Otherwise ride 75–90′ at 150–175 W.
+  - In rep 1, RPE > 7 means drop 10 W.
+- Replaces this week's 30/15s. Nothing pushed yet.
+
+**Asked:**
+- What's behind the short nights and high RHR (work, heat, feeling ill)?
+- Did any Zwift rides fail to sync?
