@@ -170,11 +170,11 @@ Check-ins, newest at the bottom: what Lucas reported, what the data said, what w
 
 **Read:**
 - Bike quality is overdue, and a controlled sub-threshold session costs less than the 30/15s, so it's the better fit for this state.
-- LT2 ≈ 250 W is an untested estimate from a November 5′ best. 245–255 W straddles it, and after a bike-light month, indoors and in the heat, the top end may sit over LT2.
+- ~~LT2 ≈ 250 W … 245–255 W straddles it.~~ **Correction (Lucas):** Saturday's 04:43 ride had a best 5′ of **343 W** (HR avg 187, max 200), 12′ 295 W and 20′ 256 W. The coach had read intervals.icu's auto-detected intervals instead of the power curve. LT2 is now ≈ 265–270 W, so 245–255 W is ~91–95% of it: sub-threshold, inside Deckard's "within 10% under".
 - The depressed markers on ~6–10 h/wk point to sleep, stress or heat (or illness), not training load.
 
 **Did:**
-- Agreed with a bike quality day tomorrow, adjusted to **3 × 12′ @ 235–245 W** (4′ pedalled at ~150 W between reps). The last rep may go to 245–250 W only if RPE ≤ 7 and HR has stayed flat within reps.
+- Agreed: **3 × 12′ @ 245–255 W** as Lucas proposed (4′ pedalled at ~150 W between reps). The first answer said 235–245 W, from the stale 250 W estimate.
 - **Go/no-go on waking:**
   - Go if RHR ≤ ~48, HRV ≥ ~65 and sleep ≥ 6h.
   - Otherwise ride 75–90′ at 150–175 W.

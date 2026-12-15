@@ -5,13 +5,13 @@ The coach's current read. Updated after check-ins and tests. Each line says how 
 **Strengths**
 - **Known:** high training tolerance. Sustained 15.6 h/wk over 12 weeks (Jul–Sep 2026), best 4 weeks 16.5 h/wk, ~15 sessions/wk with doubles, and no visible breakdown before the taper.
 - **Known:** race execution at half distance: 70.3 Florianópolis 4:27:35 (18 Oct 2026) off that block.
-- **Likely:** good bike utilization. Estimated LT2 ≈ 250 W is ~78% of 5′ power (321 W), above Deckard's ~75% standard, so VLamax is probably not high. *Estimate; the Nov tests decide.*
+- **Likely:** good bike utilization. LT2 was estimated at ≈ 250 W, ~78% of a 321 W 5′, above Deckard's ~75% standard, so VLamax is probably not high. **12 Dec 2026** (outdoor group ride, after ~1h40 and on 3h28 sleep): best 5′ **343 W**, 12′ 295 W, 20′ 256 W. At ~78% of 343 W, LT2 is now ≈ **265–270 W**. *Estimate; no formal test.*
 - **Likely:** easy-running economy improving. Run efficiency (m/min per bpm on easy runs) rose from ~1.22 (Jun–Jul) to ~1.32 (Sep–Oct 2026).
 - **Likely:** good run speed reserve. 9 × 200 m at 35–38 s (≈ 3:00/km), even and with no fade, the day after a bike VO2 session (6 Nov 2026). The estimated vVO2max (3:37/km) is probably too slow; the mile test settles it.
 
 **Weaknesses / gaps**
 - **Likely:** run durability for a marathon. 2026 long runs topped out at ~90′; the 2025 marathon (3:32) averaged HR 176, high for a marathon effort, which suggests fading or pacing above what the aerobic base supported.
-- **Hypothesis:** the bike ceiling (5′ power) has room to grow. Best 5′ (42-day window) went from ~290 to ~320 W over a year built for the 70.3, not for the ceiling, so this is the main target of the current block.
+- **Likely:** the bike ceiling (5′ power) has room to grow. Best 5′ (42-day window) went from ~290 to ~320 W over a year built for the 70.3, not for the ceiling, then to **343 W on 12 Dec 2026**, fatigued and with little structured bike work. The ceiling is still the main target of this block.
 - **Likely:** easy runs drift up to LT1. Since 28 Oct, 5 of 10 runs averaged 159–165 bpm against an estimated LT1 of ~162, and Garmin HR Z1–2 share was 37–45%. Ceiling blocks need easy to really be easy.
 - **Hypothesis:** long-ride durability. 8 Nov: 4h28 at NP 196 W (IF ~0.70) showed 16.2% aerobic decoupling (well above the ~5% healthy limit). Fuelling, heat or simply the length could explain it, so it's not confirmed yet. Re-check on capped (≤ 185 W), well-fuelled long rides. 15 Nov: 6h15 / 200 km at the same NP (196 W, with surges) decoupled **11.3%**, less on a longer ride. Better, but fuelling and the surges are unknown.
 - **Hypothesis:** swim is the least developed leg (CSS ≈ 1:35/100 m, estimated from average paces).
