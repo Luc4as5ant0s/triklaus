@@ -18,22 +18,21 @@ The coach's current read. Updated after check-ins and tests. Each line says how 
 - **Known:** swimming has stopped. One 5′ swim between 18 Oct and 16 Nov 2026.
 
 **How he responds (fill in as we learn)**
-- Recovery after VO2 blocks: unknown. Watch HRV and the 30/15 or 30/30 "on" power across weeks 1→3.
+- Response to VO2 blocks: unknown. Watch whether the 30/15 or 30/30 "on" holds or rises across weeks 1→3.
 - Back-to-back hard days (bike 30/30 on 5 Nov → track 10 × 200 on 6 Nov): reps even, RPE 8, feel good; HRV 92 → 98, resting HR 43 → 44, 8h33 sleep. On 7–8 Nov he trained long rather than easy; by 10 Nov resting HR was 39 and HRV 95, so he was recovered within ~4 days.
 - **Likely:** he goes beyond the prescription when he feels good:
   - easy runs drift to LT1;
   - the 6 Nov hill session became 200s at ~800–1500 m pace;
   - the 7–8 Nov weekend became a 1h54 run (80′ prescribed) and a 4h28 ride at NP 196 W (3 h at ≤ 185 W prescribed).
   - 14 Nov: an unplanned 85′ fartlek (~9 km at 3:53–4:30/km, HR to 196) the day before a 6h15 ride at NP 196 W.
-  Give explicit caps and conditions, and check compliance in the next briefing.
-- **Hypothesis:** explicit go/no-go rules work. On 12 Nov he skipped the 800s and ran easy when the warm-up said no.
+  He self-regulates by feel: describe each session's intended zone and sensation, and don't police compliance (Lucas, 15 Dec 2026).
 - Short sleep: 13 Nov 3h38 → HRV 72 and RHR 45–46 for two days; HRV back to 98 by 15 Nov.
-- **Likely:** sleep drives his recovery markers more than training load does. 16 Nov – 14 Dec: sleep under 6h on ~half the nights, RHR 51–53 and HRV 53–78 (vs 39–45 / ~95 in early Nov), on only ~6–10 h/wk. Heat and work stress are possible co-factors. Read RHR/HRV against sleep before blaming training.
 - **Known:** 30/15 ons at 345 W (107% of the estimated 5′) failed after ~6 reps indoors on 11 Nov 2026, while 30/30 at 345 W was completed on 5 Nov. **Likely** causes: the target was too high for 15″ recoveries, plus accumulated load (5–10 Nov: 30/30, track 200s, 1h54 run, 4h28 ride, 1h13 run; HRV 89 vs 7-d mean 95). Next 30/15s at 310–330 W, starting low.
 - Response to volume jumps: unknown above 18 h/wk. Watch HRV trend, resting HR, sleep and motivation in the durability block (Jan–Feb).
 - Heat: Porto Alegre summer (Dec–Mar) raises HR ~10 bpm at the same effort. Use RPE and power, and don't read heat as lost fitness.
 
 **Preferences**
+- **Known:** wants the coach on training, not readiness (15 Dec 2026). He judges rest and readiness by feel. The coach reads what he did and says what to improve next, in zones and sensations rather than watts or paces.
 - **Known:** doesn't want formal tests unless they change a decision (10 Nov 2026). Read the profile from training data (best 5′/20′ power, hard-session paces, races) and keep tests for moments that matter, like setting marathon threshold paces.
 - **Known:** likes stacking extra easy volume onto sessions when time allows (11 Nov 2026: +1 h after the 30/15s). Default answer is yes when it comes after the quality, stays truly easy (bike ~150–175 W, run HR ≤ ~155), is fuelled at 60–90 g/h, and doesn't compromise the next key session or sleep.
 - **Known:** the coming months are choppy: travel weeks that are run-only, some very big volume weeks, little structure. Plan in flexible blocks, and swap sessions to fit the week rather than forcing the template.
@@ -46,7 +45,6 @@ The coach's current read. Updated after check-ins and tests. Each line says how 
 | LT1 / fat oxidation | EF (NP ÷ HR) on LT1 rides; aerobic decoupling on long rides and runs | intervals EF / decoupling | EF up, decoupling < 5% |
 | Run economy | m/min per bpm on easy runs | site efficiency chart | trending up |
 | LT2 utilization | 20′ power, threshold-mile pace at the same HR | tests · sessions | up, without 5′ dropping |
-| Recovery | HRV 7-d mean vs baseline, resting HR, sleep, form (fitness − fatigue) | intervals wellness | HRV stable or up in build weeks |
 
 **Open questions**
 - Zwift rides don't reach intervals.icu (the 11 Nov 30/15s are missing), so the bike VO2 sessions, the block's key marker, are invisible. Turn on Zwift → intervals.icu sync.
