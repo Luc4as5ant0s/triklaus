@@ -179,7 +179,7 @@ Check-ins, newest at the bottom: what Lucas reported, what the data said, what w
   - Go if RHR ≤ ~48, HRV ≥ ~65 and sleep ≥ 6h.
   - Otherwise ride 75–90′ at 150–175 W.
   - In rep 1, RPE > 7 means drop 10 W.
-- Replaces this week's 30/15s. Nothing pushed yet.
+- Replaces this week's 30/15s. Pushed to Zwift and Garmin as "Subthreshold 3x12'" for Wed 16 Dec (intervals id 169024330, 78′: warm-up, 3 × 12′ subthreshold with 4′ easy spin, cool-down).
 
 **Asked:**
 - What's behind the short nights and high RHR (work, heat, feeling ill)?
