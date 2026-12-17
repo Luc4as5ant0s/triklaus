@@ -184,3 +184,20 @@ Check-ins, newest at the bottom: what Lucas reported, what the data said, what w
 **Asked:**
 - What's behind the short nights and high RHR (work, heat, feeling ill)?
 - Did any Zwift rides fail to sync?
+
+## 2026-12-17 · VO2 ride after two threshold days?
+
+**Lucas:** did a threshold bike Tue and a threshold run Wed. Asked whether today should be a VO2 ride.
+
+**Data:**
+- **Tue bike:** not in intervals.icu. Zwift rides still don't sync, so the session can't be read.
+- **Wed treadmill (49′):** 10 × 3′ with 1′ easy. HR rose steadily across the set into threshold range. An evening easy run followed.
+- **Last bike VO2:** the 30/15s on 11 Nov, which faded. The 10 Dec 30/15s weren't done. Saturday's 343 W best 5′ came from a group ride, not a structured session.
+
+**Read:**
+- VO2 is the one system the "raise the ceiling" block is built around, and it's the one that hasn't had structured work. Doing it this week is right.
+- With threshold Tue and Wed, three quality days in a row push the week's intensity share up. The rest of the week should be easy volume: long ride and long run under LT1, the durability side the bike is missing.
+
+**Did:** recommended 30/15s today (3 sets, ons at the hard end of a 5′ effort, never a sprint; offs pedalled easy), then easy volume through the weekend. Nothing pushed yet.
+
+**Open:** turn on Zwift → intervals.icu activity sync; the bike quality sessions are invisible without it.
