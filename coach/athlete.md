@@ -47,7 +47,7 @@ The coach's current read. Updated after check-ins and tests. Each line says how 
 | LT2 utilization | 20′ power, threshold-mile pace at the same HR | tests · sessions | up, without 5′ dropping |
 
 **Open questions**
-- Zwift rides don't reach intervals.icu (the 11 Nov 30/15s are missing), so the bike VO2 sessions, the block's key marker, are invisible. Turn on Zwift → intervals.icu sync.
+- Zwift rides don't reach intervals.icu. **Cause found 17 Dec 2026:** the Zwift connection only has "upload workouts" on; activity sync (`zwift_sync_activities`) is off. The API key can't change it (the PUT returns 200 and ignores the field), so it must be switched on in intervals.icu → Settings → Zwift. Past Zwift rides need a backfill (Strava or FIT export).
 - Real LT1 / LT2 (bike and run): lab lactate test, or the Nov field tests.
 - Body weight (for W/kg) and Zwift FTP (must equal intervals.icu FTP, currently 280 W).
 - LTHR: Garmin 190 vs intervals.icu 186. Settle it with a 30′ run TT or the lab.
